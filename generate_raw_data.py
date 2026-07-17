@@ -10,7 +10,7 @@ from datetime import datetime, timedelta
 
 random.seed(42)
 
-OUT = "/home/claude/data_eng_practice/raw_data"
+OUT = "raw_data"
 
 first_names = ["James","Maria","John","Linda","Robert","Patricia","Michael","Jennifer",
                "David","Elizabeth","William","Barbara","Richard","Susan","Joseph","Jessica"]

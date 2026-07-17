@@ -7,7 +7,7 @@ Mimics `dbt run` + `dbt test`:
 import sqlite3
 import re
 
-DB = "/home/claude/data_eng_practice/warehouse.db"
+DB = "warehouse.db"
 
 STAGING_MODELS = [
     "sql/staging/stg_advisors.sql",
@@ -24,7 +24,7 @@ MART_MODELS = [
 def run_models(conn, paths, layer_name):
     print(f"\n=== Running {layer_name} models ===")
     for p in paths:
-        full = f"/home/claude/data_eng_practice/{p}"
+        full = p
         with open(full) as f:
             sql = f.read()
         conn.executescript(sql)
@@ -34,7 +34,7 @@ def run_models(conn, paths, layer_name):
 
 def run_tests(conn):
     print("\n=== Running schema tests ===")
-    with open("/home/claude/data_eng_practice/tests/schema_tests.sql") as f:
+    with open("tests/schema_tests.sql") as f:
         content = f.read()
     # split on "-- name:" markers
     chunks = re.split(r"-- name:\s*", content)[1:]

@@ -2,8 +2,8 @@
 import sqlite3
 import csv
 
-DB = "/home/claude/data_eng_practice/warehouse.db"
-RAW_DIR = "/home/claude/data_eng_practice/raw_data"
+DB = "warehouse.db"
+RAW_DIR = "raw_data"
 
 conn = sqlite3.connect(DB)
 cur = conn.cursor()
