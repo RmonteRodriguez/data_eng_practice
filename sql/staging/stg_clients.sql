@@ -12,3 +12,5 @@ SELECT
     CASE WHEN NULLIF(TRIM(email), '') IS NULL THEN 1 ELSE 0 END AS is_missing_email
 FROM raw_clients;
 -- placeholder edit to simulate a PR
+
+-- placeholder edit to simulate a PR: adds a data-quality flag
